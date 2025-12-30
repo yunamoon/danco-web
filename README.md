@@ -1,36 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# DANCO 🧶
 
-## Getting Started
+**DANCO**는 뜨개 작업의 전 과정을 한 곳에서 관리할 수 있는 뜨개 플랫폼입니다.  
+도안 진행 기록, 코·단 계산, 가이드 확인, 그리고 소소한 기록까지  
+뜨개하는 모든 순간을 놓치지 않도록 돕습니다.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ 주요 기능 (MVP)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🧶 프로젝트 관리
+- 뜨개 프로젝트 생성 및 관리
+- 현재 단 수 체크 및 진행률 표시
+- 다음 작업을 위한 메모 기록
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 🧮 코·단 계산기
+- 레글런 코 분배 계산
+- 앞판 / 뒷판 코 계산
+- 홀수 ↔ 짝수 코 변환
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 📚 도안 가이드
+- 초보자 기준 도안 큐레이션
+- 난이도별 분류
+- 자주 막히는 구간 안내
 
-## Learn More
+### 🧵 뜨개 기록
+- 오늘의 뜨개 한 줄 기록
+- 완성 작품 기록 및 보관
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🛠 기술 스택
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🚧 개발 상태
+현재 MVP 기능을 중심으로 개발 중입니다.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎯 프로젝트 목표
+- 뜨개 과정에서 발생하는 반복적인 계산과 기록의 불편함 해소
+- 초보자부터 숙련자까지 사용할 수 있는 직관적인 뜨개 도구 제공
+- 비교와 경쟁이 아닌, 지속적인 만
